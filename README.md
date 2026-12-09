@@ -1,14 +1,14 @@
 <h1 align="center">Hi, I'm Sohan Chandra 👋</h1>
-<h3 align="center">Technical Product Manager · Business Analyst · Data & AI</h3>
+<h3 align="center">Product Manager · Data & AI</h3>
 
 <p align="center">
   <a href="https://sohanchandra123.github.io/SohanChandraPortfolio/"><img src="https://img.shields.io/badge/Portfolio-7c6cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:sohanchandra.work@gmail.com"><img src="https://img.shields.io/badge/Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
 </p>
 
-I turn ambiguous business problems into shipped, data-driven products. I've spent **5+ years** across product ownership, business analysis and hands-on engineering at **Vosyn, Capgemini and Wipro**, plus AI and software engineering roles at **Reality AI Labs** and **Orange EV**.
+I turn ambiguous business problems into shipped, data-driven products. My path runs from engineering into product: **AI Engineer at Reality AI Labs** → **Software Engineer at Orange EV** → **Technical Product Manager at Vosyn** → **Product Manager at Acxiom** → **Product Manager at Omnicom**.
 
-- 🎯 **Now:** Technical Product Manager at Vosyn
+- 🎯 **Now:** Product Manager at Omnicom
 - 🎓 **M.S. Computer Science**, University of Kansas
 - 📜 **PMP®** · **CSPO®** · Google Project Management
 - 🛠️ I enjoy the space where product thinking meets data: requirements → SQL/ML → dashboards → decisions
@@ -56,4 +56,4 @@ I turn ambiguous business problems into shipped, data-driven products. I've spen
 
 ---
 
-<p align="center"><i>Open to Product Manager, Technical PM and Business/Data Analyst roles. Let's connect!</i></p>
+<p align="center"><i>Always happy to talk product, data and AI. Let's connect!</i></p>
